@@ -1,0 +1,70 @@
+{
+  "common": {
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "create": "Crear",
+    "search": "Buscar",
+    "loading": "Cargando...",
+    "error": "Error",
+    "success": "Éxito",
+    "confirm": "Confirmar",
+    "close": "Cerrar"
+  },
+  "navigation": {
+    "home": "Inicio",
+    "login": "Iniciar sesión",
+    "register": "Registrarse",
+    "dashboard": "Panel",
+    "logout": "Cerrar sesión",
+    "backToHome": "Volver a la página de inicio",
+    "contactSupport": "Contactar soporte"
+  },
+  "landing": {
+    "title": "Crea propuestas profesionales en minutos",
+    "subtitle": "Genera propuestas con IA, personalízalas y exporta PDFs profesionales para tus clientes. Deja de perder horas en propuestas y empieza a ganar más proyectos.",
+    "getStarted": "Comenzar",
+    "watchDemo": "Ver demo"
+  },
+  "login": {
+    "title": "Iniciar sesión",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "forgotPassword": "¿Olvidaste tu contraseña?",
+    "signIn": "Iniciar sesión",
+    "noAccount": "¿No tienes cuenta?",
+    "signUp": "Regístrate"
+  },
+  "register": {
+    "title": "Crear cuenta",
+    "name": "Nombre",
+    "email": "Correo electrónico",
+    "password": "Contraseña",
+    "confirmPassword": "Confirmar contraseña",
+    "createAccount": "Crear cuenta",
+    "haveAccount": "¿Ya tienes cuenta?",
+    "signIn": "Iniciar sesión"
+  },
+  "dashboard": {
+    "title": "Panel de control",
+    "welcome": "Bienvenido, {{name}}",
+    "createProposal": "Crear propuesta",
+    "yourProposals": "Tus propuestas",
+    "templates": "Plantillas",
+    "settings": "Configuración"
+  },
+  "errors": {
+    "required": "Este campo es obligatorio",
+    "email": "Correo electrónico inválido",
+    "minLength": "Debe tener al menos {{min}} caracteres",
+    "maxLength": "No puede tener más de {{max}} caracteres",
+    "passwordMismatch": "Las contraseñas no coinciden",
+    "generic": "Ha ocurrido un error. Por favor, intenta de nuevo.",
+    "notFound": {
+      "title": "Página no encontrada",
+      "message": "Lo sentimos, no pudimos encontrar la página que buscas."
+    }
+  }
+}
+

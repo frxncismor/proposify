@@ -1,0 +1,70 @@
+{
+  "common": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "confirm": "Confirm",
+    "close": "Close"
+  },
+  "navigation": {
+    "home": "Home",
+    "login": "Log in",
+    "register": "Sign up",
+    "dashboard": "Dashboard",
+    "logout": "Log out",
+    "backToHome": "Go back home",
+    "contactSupport": "Contact support"
+  },
+  "landing": {
+    "title": "Create professional proposals in minutes",
+    "subtitle": "Generate proposals with AI, customize them, and export beautiful PDFs for your clients. Stop spending hours on proposals and start winning more projects.",
+    "getStarted": "Get Started",
+    "watchDemo": "Watch Demo"
+  },
+  "login": {
+    "title": "Sign in",
+    "email": "Email",
+    "password": "Password",
+    "forgotPassword": "Forgot your password?",
+    "signIn": "Sign in",
+    "noAccount": "Don't have an account?",
+    "signUp": "Sign up"
+  },
+  "register": {
+    "title": "Create account",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "createAccount": "Create account",
+    "haveAccount": "Already have an account?",
+    "signIn": "Sign in"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome, {{name}}",
+    "createProposal": "Create proposal",
+    "yourProposals": "Your proposals",
+    "templates": "Templates",
+    "settings": "Settings"
+  },
+  "errors": {
+    "required": "This field is required",
+    "email": "Invalid email",
+    "minLength": "Must be at least {{min}} characters",
+    "maxLength": "Cannot exceed {{max}} characters",
+    "passwordMismatch": "Passwords do not match",
+    "generic": "An error occurred. Please try again.",
+    "notFound": {
+      "title": "Page not found",
+      "message": "Sorry, we couldn't find the page you're looking for."
+    }
+  }
+}
+

@@ -1,0 +1,9 @@
+{
+  "$schema": "https://html-validate.org/schema.json",
+  "extends": ["html-validate:recommended"],
+  "rules": {
+    "attr-case": "off",
+    "element-required-attributes": "off",
+    "void-style": "off"
+  }
+}

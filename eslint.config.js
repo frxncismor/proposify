@@ -42,6 +42,7 @@ module.exports = defineConfig([
       angular.configs.templateAccessibility,
       prettier,
     ],
-    rules: {},
+    rules: {
+    },
   }
 ]);
